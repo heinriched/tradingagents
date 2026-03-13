@@ -15,26 +15,26 @@
 
 ## 文档结构
 
+### 🔍 项目解构（推荐入门）
+- [**项目工作原理完整解构**](./HOW_IT_WORKS.md) - 从零理解整个系统如何运转 ✨
+
 ### 📋 概览文档
 - [项目概述](./overview/project-overview.md) - 项目的基本介绍和目标
 - [快速开始](./overview/quick-start.md) - 快速上手指南
 - [安装指南](./overview/installation.md) - 详细的安装说明
 
 ### 🏗️ 架构文档
-- [系统架构](./architecture/system-architecture.md) - 整体系统架构设计 (v0.1.7更新) ✨
-- [容器化架构](./architecture/containerization-architecture.md) - Docker容器化架构设计 (v0.1.7新增) ✨
-- [数据库架构](./architecture/database-architecture.md) - MongoDB+Redis数据库架构
-- [智能体架构](./architecture/agent-architecture.md) - 智能体设计模式
-- [数据流架构](./architecture/data-flow-architecture.md) - 数据处理流程
-- [图结构设计](./architecture/graph-structure.md) - LangGraph 图结构设计
-- [配置优化指南](./architecture/configuration-optimization.md) - 架构优化历程详解
+- [系统架构](./architecture/v0.1.13/system-architecture.md) - 整体系统架构设计 ✨
+- [智能体架构](./architecture/v0.1.13/agent-architecture.md) - 智能体设计模式 ✨
+- [数据流架构](./architecture/v0.1.13/data-flow-architecture.md) - 数据处理流程 ✨
+- [图结构设计](./architecture/v0.1.13/graph-structure.md) - LangGraph 图结构设计 ✨
 
 ### 🤖 智能体文档
-- [分析师团队](./agents/analysts.md) - 各类分析师智能体详解
-- [研究员团队](./agents/researchers.md) - 研究员智能体设计
-- [交易员](./agents/trader.md) - 交易决策智能体
-- [风险管理](./agents/risk-management.md) - 风险管理智能体
-- [管理层](./agents/managers.md) - 管理层智能体
+- [分析师团队](./agents/v0.1.13/analysts.md) - 各类分析师智能体详解
+- [研究员团队](./agents/v0.1.13/researchers.md) - 研究员智能体设计
+- [交易员](./agents/v0.1.13/trader.md) - 交易决策智能体
+- [风险管理](./agents/v0.1.13/risk-management.md) - 风险管理智能体
+- [管理层](./agents/v0.1.13/managers.md) - 管理层智能体
 
 ### 📊 数据处理
 - [数据源集成](./data/data-sources.md) - 支持的数据源和API (含A股支持) ✨
